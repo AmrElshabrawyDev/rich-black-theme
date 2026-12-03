@@ -1,5 +1,23 @@
+# Left out of the .vsix: only package.json, the themes, the icon, README,
+# CHANGELOG and LICENSE ship. vsce turns the README's relative image links
+# into links to the GitHub repository, so the screenshots stay out too.
 .vscode/**
 .vscode-test/**
-.gitignore
-vsc-extension-quickstart.md
+.github/**
 node_modules/**
+scripts/**
+tests/**
+coverage/**
+assets/*.jpg
+assets/*.png
+!assets/amr250.png
+*.vsix
+.gitignore
+.gitattributes
+.prettierrc.json
+.prettierignore
+eslint.config.js
+tsconfig.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+vsc-extension-quickstart.md

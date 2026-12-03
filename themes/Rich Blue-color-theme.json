@@ -132,7 +132,7 @@
     "editorIndentGuide.activeBackground1": "#7aa2f7cc",
     "editorIndentGuide.background1": "#7aa2f740",
     "editorLineNumber.activeForeground": "#c0caf5",
-    "editorLineNumber.foreground": "#565f89",
+    "editorLineNumber.foreground": "#5a638f",
     "editorLink.activeForeground": "#7dcfff",
     "editorMarkerNavigation.background": "#1a1b26",
     "editorMarkerNavigationError.background": "#f7768e",
@@ -462,7 +462,7 @@
       ],
       "settings": {
         "fontStyle": "italic bold",
-        "foreground": "#565f89" // Dark blue for comments
+        "foreground": "#5a638f" // Dark blue for comments
       }
     },
     {

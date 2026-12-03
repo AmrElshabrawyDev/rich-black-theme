@@ -7,13 +7,20 @@
   "pricing": "Free",
   "author": {
     "name": "Amr Elshabrawy",
-    "url": "https://github.com/Amr-Elshabrawy-Dev"
+    "url": "https://github.com/AmrElshabrawyDev"
   },
-  "engines": {
-    "vscode": "^1.80.0"
+  "license": "MIT",
+  "homepage": "https://github.com/AmrElshabrawyDev/rich-black-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AmrElshabrawyDev/rich-black-theme"
   },
   "bugs": {
-    "url": "https://github.com/Amr-Elshabrawy-Dev/rich-black-theme/issues"
+    "url": "https://github.com/AmrElshabrawyDev/rich-black-theme/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0",
+    "node": ">=22.18"
   },
   "galleryBanner": {
     "color": "#121726",
@@ -48,10 +55,6 @@
     "cosmic",
     "cosmic night"
   ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/Amr-Elshabrawy-Dev/rich-black-theme"
-  },
   "contributes": {
     "themes": [
       {
@@ -86,11 +89,32 @@
       }
     ]
   },
-  "license": "MIT",
-  "sponsor": {
-    "url": "https://github.com/sponsors/Amr-Elshabrawy-Dev"
+  "type": "module",
+  "packageManager": "pnpm@12.25.1",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test",
+    "package": "vsce package --no-dependencies",
+    "publish:vscode": "vsce publish --no-dependencies",
+    "publish:openvsx": "ovsx publish --no-dependencies"
   },
-  "dependencies": {
-    "amr-rich-black-theme": "file:"
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "@vscode/vsce": "^4.1.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "jsonc-parser": "^3.3.1",
+    "ovsx": "^1.4.0",
+    "prettier": "^3.10.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }

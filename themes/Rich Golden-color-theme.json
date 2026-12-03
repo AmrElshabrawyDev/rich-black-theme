@@ -132,7 +132,7 @@
     "editorIndentGuide.activeBackground1": "#FFD60Acc",
     "editorIndentGuide.background1": "#FFD60A40",
     "editorLineNumber.activeForeground": "#FFF6C2",
-    "editorLineNumber.foreground": "#3D4C5A",
+    "editorLineNumber.foreground": "#4D6071",
     "editorLink.activeForeground": "#1FC7FF",
     "editorMarkerNavigation.background": "#000A1B",
     "editorMarkerNavigationError.background": "#f47CC4",
@@ -488,7 +488,7 @@
       ],
       "settings": {
         "fontStyle": "italic bold",
-        "foreground": "#3D4C5A"
+        "foreground": "#4D6071"
       }
     },
     {

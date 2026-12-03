@@ -122,7 +122,7 @@
     "editorSuggestWidget.background": "#021320",
     "editorHoverWidget.background": "#021320",
     "editorWidget.border": "#5f7e97",
-    "editorLineNumber.foreground": "#4b6479",
+    "editorLineNumber.foreground": "#4c667b",
     "editorLineNumber.activeForeground": "#C5E4FD",
     "editorWidget.resizeBorder": "#5f7e97",
     "editorSuggestWidget.border": "#5f7e97",
