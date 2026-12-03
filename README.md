@@ -1,133 +1,100 @@
-# 🎨 Rich Black Theme for VS Code
+<div align="center">
+  <img src="assets/amr250.png" alt="Amr Rich Theme icon" width="96" height="96">
 
-Transform your coding environment with this meticulously crafted dark theme collection for Visual Studio Code. Featuring:
+  <h1>Amr Rich Theme</h1>
 
-- 🖤 True black background perfectly optimized for OLED/AMOLED displays
-- 🎨 Intelligent syntax highlighting with semantic color mapping
-- 🌈 Scientific color theory-based palette for maximum readability
-- 🔷 Distinctive accent colors that pop without strain
-- ✨ Modern, clutter-free interface design
-- 💻 Performance optimized for marathon coding sessions
-- 🎯 Enhanced contrast for better code comprehension
-- 🌙 Multiple variants for different lighting conditions
+  <p>Six dark color themes for VS Code and the editors built on it: Rich Github, Night Owl, Blue, Dark, Golden and Cosmic Night. Every theme is tested so its code text, comments and line numbers stay readable.</p>
 
-Perfect for developers who demand both aesthetics and functionality in their coding environment. Available in six carefully crafted variants:
+  <p>
+    <a href="https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme"><img src="https://img.shields.io/visual-studio-marketplace/v/rich-black-theme.amr-rich-black-theme?style=flat-square&amp;label=Marketplace" alt="Marketplace version"></a>
+    <a href="https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme"><img src="https://img.shields.io/visual-studio-marketplace/i/rich-black-theme.amr-rich-black-theme?style=flat-square&amp;label=installs" alt="Marketplace installs"></a>
+    <a href="https://github.com/AmrElshabrawyDev/rich-black-theme/actions/workflows/test.yml"><img src="https://github.com/AmrElshabrawyDev/rich-black-theme/actions/workflows/test.yml/badge.svg?branch=main" alt="Tests"></a>
+  </p>
+</div>
 
-- 🖤 **Rich Black** - Pure OLED-optimized dark theme with perfect contrast and vibrant accents for crystal-clear code visibility
-- 🦉 **Rich Night Owl** - Gentle dark blue tones specially designed for reduced eye strain during late-night coding sessions
-- 🌊 **Rich Blue** - Professional navy-based dark theme with enhanced readability and color semantics for focused daytime development
-- 🐱 **Rich Github** - Modern dark interpretation of GitHub's familiar color palette with improved contrast and visual hierarchy
-- ✨ **Rich Golden** - Luxurious dark theme featuring warm golden accents and amber undertones for a sophisticated coding experience
-- 🌌 **Rich Cosmic Night** - Celestial-inspired dark theme with subtle brown undertones and stellar highlights for an immersive atmosphere
+## The themes
+
+| Theme                 | Feel                                                  |
+| --------------------- | ----------------------------------------------------- |
+| **Rich Github**       | GitHub's dark colors, with brighter text              |
+| **Rich Night Owl**    | Deep blue background, soft text for late hours        |
+| **Rich Blue**         | Dark violet-blue background, cool accents             |
+| **Rich Dark**         | Dark navy background, muted blue-gray text            |
+| **Rich Golden**       | Near-black background, warm golden text               |
+| **Rich Cosmic Night** | Near-black background, azure, purple and mint accents |
 
 <details>
-<summary>🖤 <strong>Rich Dark Preview</strong></summary>
-<img width="100%" src="./assets/rich-dark.jpg" alt="Rich dark syntax highlighting preview">
+<summary><strong>Rich Github</strong> preview</summary>
+<img width="100%" src="./assets/rich-github.jpg" alt="Rich Github theme: a TypeScript file in VS Code">
 </details>
 
 <details>
-<summary>🦉 <strong>Night Owl Preview</strong></summary>
-<img width="100%" src="./assets/night-owl.jpg" alt="Night Owl syntax highlighting preview">
+<summary><strong>Rich Night Owl</strong> preview</summary>
+<img width="100%" src="./assets/night-owl.jpg" alt="Rich Night Owl theme: a TypeScript file in VS Code">
 </details>
 
 <details>
-<summary>🌊 <strong>Rich Blue Preview</strong></summary>
-<img width="100%" src="./assets/rich-blue.jpg" alt="Rich blue syntax highlighting preview">
+<summary><strong>Rich Blue</strong> preview</summary>
+<img width="100%" src="./assets/rich-blue.jpg" alt="Rich Blue theme: a TypeScript file in VS Code">
 </details>
 
 <details>
-<summary>🐱 <strong>Rich Github Preview</strong></summary>
-<img width="100%" src="./assets/rich-github.jpg" alt="Rich Github syntax highlighting preview">
+<summary><strong>Rich Dark</strong> preview</summary>
+<img width="100%" src="./assets/rich-dark.jpg" alt="Rich Dark theme: a TypeScript file in VS Code">
 </details>
 
----
+### Readable, and tested
 
-## 📦 Installation
+Contrast ratios on the editor background (WCAG 2). Text needs 4.5:1 to read
+comfortably; comments and line numbers are kept at 3:1 or more, so they stay
+quieter than code without fading out. The tests fail if any theme drops below
+these numbers, and this table is generated from the theme files.
 
-### 1️⃣ Via VS Code Marketplace (Recommended)
+<!-- contrast-table-start -->
 
-1. Launch **Visual Studio Code**
-2. Access the **Extensions view**:
-   - Click the **Extensions icon** in the sidebar
-   - Use keyboard shortcut:
-     - Windows/Linux: `Ctrl + Shift + X`
-     - macOS: `Cmd + Shift + X`
-3. In the search box, type **"Amr Rich Black Theme"**
-4. Locate the theme in the results and click **Install**
-5. Once installed, click **Reload** to activate
-6. Select the theme:
-   - Press `Ctrl/Cmd + K + T`
-   - Choose "Rich Black" from the list
-7. 🌟 If you enjoy the theme, please consider rating it!
+| Theme             | Editor background | Code text | Comments | Line numbers |
+| ----------------- | ----------------- | --------- | -------- | ------------ |
+| Rich Blue         | `#191720`         | 11.0:1    | 3.1:1    | 3.1:1        |
+| Rich Dark         | `#121726`         | 10.5:1    | 3.1:1    | 3.1:1        |
+| Rich Night Owl    | `#011627`         | 13.5:1    | 3.9:1    | 3.1:1        |
+| Rich Github       | `#0D1117`         | 17.4:1    | 3.6:1    | 3.6:1        |
+| Rich Golden       | `#000814`         | 18.4:1    | 3.1:1    | 3.1:1        |
+| Rich Cosmic Night | `#101014`         | 11.8:1    | 3.1:1    | 3.1:1        |
 
-### 2️⃣ Via Quick Open
+<!-- contrast-table-end -->
 
-1. Launch VS Code
-2. Press `Ctrl/Cmd + P`
-3. Paste: `ext install amr-rich-black-theme`
-4. Press Enter
+## Install
 
-### 3️⃣ Manual Installation
+### VS Code
 
-You can also install the extension directly using the terminal:
+Open the Extensions view (`Ctrl+Shift+X`, or `Cmd+Shift+X` on macOS), search for
+**Amr Rich Theme** and click **Install**. Or press `Ctrl+P` and paste:
 
-```bash
-code --install-extension amr-rich-black-theme
+```text
+ext install rich-black-theme.amr-rich-black-theme
 ```
 
----
+From a terminal:
 
-## Issues & Suggestions
+```bash
+code --install-extension rich-black-theme.amr-rich-black-theme
+```
 
-For any issues or suggestions, please use [GitHub issues](https://github.com/AmrElshabrawyDev/rich-black-theme/issues).
+### Cursor, Antigravity, VSCodium and other VS Code-based editors
 
----
+Search for **Amr Rich Theme** in the editor's Extensions view. These editors may
+use a different extension store than VS Code; if the theme is not listed there:
 
-## 🔍 Features
+1. Download the `.vsix` file from the [latest release](https://github.com/AmrElshabrawyDev/rich-black-theme/releases/latest).
+2. In the editor, open the Command Palette (`Ctrl+Shift+P`) and run **Extensions: Install from VSIX...**
+3. Pick the file you downloaded.
 
-### 📱 Display Optimization
+## Choose a theme
 
-- 🖤 OLED/AMOLED Optimized: True black (#000000) background for perfect contrast
-- 🌙 Low-Light Mode: Carefully calibrated colors for night-time coding
-- 👀 Eye Care: Reduced blue light emission and optimal contrast ratios
-
-### 🎨 Syntax Enhancement
-
-- 🎯 Semantic Token Support: Advanced language-aware highlighting
-- 🔍 Context-Aware Colors: Different hues for variables, functions, and types
-- 📝 Rich Typography: Optional italics for comments, keywords, and decorators
-- 🎭 Bracket Pair Colorization: Enhanced nested code readability
-
-### 💻 Editor Integration
-
-- ⚡ Performance Optimized: Minimal GPU usage and instant rendering
-- 🔄 Git Integration: Distinctive colors for added, modified, and deleted content
-- 💠 Minimap Enhancement: Clear code structure visualization
-- 📊 Indent Guidelines: Subtle but clear indentation markers
-
-### 🛠 Development Features
-
-- 🔍 Debug Highlighting: Clear indication of breakpoints and current execution
-- ⚠️ Error Visualization: Distinct colors for errors, warnings, and info
-- 📱 Panel Integration: Themed terminal, output, and debug console
-- 🎯 Peek View: Enhanced inline code reference viewing
-
-### 🎛 Workbench Features
-
-- 🎨 Custom UI Elements: Themed scrollbars, buttons, and panels
-- 📑 Tab Management: Clear active/inactive tab distinction
-- 💫 Status Bar: Information-rich bottom bar with clear indicators
-- 🔲 Panel Borders: Subtle separation between UI elements
-
----
-
-## 🛠️ How to Use
-
-- Open Command Palette (Ctrl + Shift + P or Cmd + Shift + P).
-- Type Preferences: Color Theme.
-- Search for "Rich Dark Theme" and select it.
-
-Alternatively, you can modify your `settings.json`:
+Press `Ctrl+K` then `Ctrl+T` (`Cmd+K` `Cmd+T` on macOS) and pick one of the six
+themes. Or set it in `settings.json`, using one of these exact names:
+`Rich Github`, `Rich Night Owl`, `Rich Blue`, `Rich Dark`, `Rich Golden`,
+`Rich Cosmic Night`.
 
 ```json
 {
@@ -135,138 +102,76 @@ Alternatively, you can modify your `settings.json`:
 }
 ```
 
----
+### The same colors in your terminal
 
-## ⚙️ Recommended Settings
+Rich Github's terminal colors are the base of
+[amr-dotfiles](https://github.com/AmrElshabrawyDev/amr-dotfiles): one prompt and
+one palette for zsh, bash and PowerShell, with a matching Windows Terminal scheme.
 
-For the best experience with Rich Black Theme, we recommend the following configurations in your VS Code `settings.json`:
+## Recommended settings
 
-### 📝 Basic Settings
-
-- Optimized font configuration
-- Enhanced readability settings
-- Improved visual appearance
-- Customized cursor behavior
-
-### 🎨 Theme Customization
-
-You can further personalize your setup by adding these settings:
+Optional: the settings the previews were taken with. The last three need the
+extensions they name (Indent Rainbow, Material Icon Theme and Fluent Icons).
 
 ```json
 {
-  "window.zoomLevel": -0.25,
-  "editor.fontFamily": "Cascadia Code, VictorMono Nerd Font, Fira Code",
+  "workbench.colorTheme": "Rich Github",
+  "editor.fontFamily": "Cascadia Code, Fira Code, monospace",
   "editor.fontSize": 16,
   "editor.lineHeight": 30,
-  "editor.fontWeight": "bold",
-  "terminal.integrated.fontWeight": "bold",
-  "terminal.integrated.fontFamily": "MesloLGS NF",
-  "editor.fontLigatures": "'ss02', 'ss03', 'ss19', 'ss20'",
-  "editor.showFoldingControls": "always",
-  "workbench.colorTheme": "Rich Black Theme",
-  "workbench.editor.pinnedTabSizing": "compact",
-  "editor.wordWrap": "bounded",
-  "editor.wordWrapColumn": 100,
+  "editor.fontLigatures": true,
   "editor.renderLineHighlight": "gutter",
-  "indentRainbow.indicatorStyle": "light",
-  "indentRainbow.colors": [
-    "rgba(49, 142, 204,0.3)",
-    "rgba(127,255,127,0.3)",
-    "rgba(255,127,255,0.3)",
-    "rgba(255,255,64,0.3)"
-  ],
-  "workbench.iconTheme": "material-icon-theme",
-  "workbench.productIconTheme": "fluent-icons",
   "editor.cursorBlinking": "expand",
   "editor.cursorSmoothCaretAnimation": "on",
-  "editor.cursorWidth": 4
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "indentRainbow.indicatorStyle": "light",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.productIconTheme": "fluent-icons"
 }
 ```
 
----
+## Development
 
-## 📖 Contributing
+Needs Node.js 22.18 or newer and pnpm.
 
-We welcome contributions to make this theme even better! Here's how you can help:
+```bash
+pnpm install
+```
 
-### 🚀 Getting Started
+```bash
+pnpm check
+```
 
-1. Fork the repository
-2. Clone your fork: `git clone https://github.com/YOUR-USERNAME/rich-black-theme.git`
-3. Create a feature branch: `git checkout -b feature/your-feature-name`
-4. Install dependencies: `npm install`
+`pnpm check` runs ESLint, Prettier, the TypeScript check, the contrast-table
+check and the tests. Press `F5` in VS Code to open a window with the themes
+from this folder, and `pnpm package` builds the `.vsix`.
 
-### 💻 Development
+Issues and ideas are welcome in [GitHub issues](https://github.com/AmrElshabrawyDev/rich-black-theme/issues).
+See the [changelog](CHANGELOG.md) for what changed in each version.
 
-1. Make your changes to the theme files in the `themes` directory
-2. Test your changes:
-   - Press F5 to open a new VS Code window with your changes
-   - Use `npm run test` to run theme tests
-3. Update documentation if needed
+## License
 
-### 📝 Submission Guidelines
-
-1. Ensure your code follows our style guidelines
-2. Add comments for any complex color choices
-3. Test your theme in different file types
-4. Commit your changes: `git commit -m "feat: add new feature"`
-5. Push to your fork: `git push origin feature/your-feature-name`
-6. Open a Pull Request with:
-   - Clear description of changes
-   - Screenshots if applicable
-   - Any related issues
-
-### 🔍 What We're Looking For
-
-- Bug fixes
-- Color scheme improvements
-- New theme variants
-- Documentation enhancements
-- Accessibility improvements
-
-For major changes, please open an issue first to discuss your ideas.
+MIT © 2024–2026 Amr Elshabrawy
 
 ---
-
-## 📜 License
-
-- This extension is licensed under the MIT License.
-
----
-
-## 🙌 Acknowledgments
-
-- Thank you to the open-source community that continuously improves the tools we use every day.
-- This extension relies on standard VS Code UI and built-in themes but aims to offer a more cohesive black interface experience.
-
----
-
-## 🌐 Support
 
 <div align="center">
+  <a href="https://amrelshabrawydev.github.io">
+    <img src="https://amrelshabrawydev.github.io/logo-512.png" alt="Amr Elshabrawy logo" width="72" height="72">
+  </a>
 
-[![⭐ Star This Theme](https://img.shields.io/github/stars/AmrElshabrawyDev/rich-black-theme?style=for-the-badge&logo=github&color=yellow)](https://github.com/AmrElshabrawyDev/rich-black-theme) [![VS Code Downloads](https://img.shields.io/visual-studio-marketplace/d/rich-black-theme.amr-rich-black-theme?style=for-the-badge&logo=visualstudiocode&color=blue)](https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme) [![VS Code Installs](https://img.shields.io/visual-studio-marketplace/i/rich-black-theme.amr-rich-black-theme?style=for-the-badge&logo=visualstudiocode&color=blue)](https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme) [![VS Code Rating](https://img.shields.io/visual-studio-marketplace/r/rich-black-theme.amr-rich-black-theme?style=for-the-badge&logo=visualstudiocode&color=blue)](https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme)
+  <p><strong>Amr Elshabrawy</strong> · Front-End Developer · React, Next.js &amp; TypeScript</p>
 
+  <p>
+    <a href="https://amrelshabrawydev.github.io"><img src="https://img.shields.io/badge/Website-003543?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDJGRjVFIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkuNSIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iNCIgcnk9IjkuNSIvPjxwYXRoIGQ9Ik0yLjUgMTJoMTlNNCA3aDE2TTQgMTdoMTYiLz48L2c%2BPC9zdmc%2B" alt="Website"></a>
+    <a href="https://www.linkedin.com/in/amr-elshabrawy-dev"><img src="https://img.shields.io/badge/LinkedIn-003543?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iIzAwODdEOCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuNCIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8%2BPHBhdGggZD0iTTkgOWgzLjh2MS43QzEzLjUgOS42IDE1IDkgMTYuNSA5IDE5LjYgOSAyMSAxMSAyMSAxNC4zVjIxaC00di02LjJjMC0xLjYtLjYtMi41LTEuOS0yLjUtMS40IDAtMi4xIDEtMi4xIDIuNVYyMUg5eiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn"></a>
+    <a href="https://github.com/AmrElshabrawyDev"><img src="https://img.shields.io/badge/GitHub-003543?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub"></a>
+    <a href="https://mostaql.com/u/Amr_Elshabrawy"><img src="https://img.shields.io/badge/Mostaql-003543?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iIzIwQjJBQSI%2BPHBhdGggZD0iTTkgM2g2YTIgMiAwIDAgMSAyIDJ2MmgtMlY1SDl2Mkg3VjVhMiAyIDAgMCAxIDItMnoiLz48cmVjdCB4PSIyIiB5PSI3IiB3aWR0aD0iMjAiIGhlaWdodD0iMTMiIHJ4PSIyIi8%2BPC9nPjwvc3ZnPg%3D%3D" alt="Mostaql"></a>
+    <a href="https://khamsat.com/user/amrelshabrawydev"><img src="https://img.shields.io/badge/Khamsat-003543?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI0ZGQTA3QSI%2BPHBhdGggZD0iTTkgM2g2YTIgMiAwIDAgMSAyIDJ2MmgtMlY1SDl2Mkg3VjVhMiAyIDAgMCAxIDItMnoiLz48cmVjdCB4PSIyIiB5PSI3IiB3aWR0aD0iMjAiIGhlaWdodD0iMTMiIHJ4PSIyIi8%2BPC9nPjwvc3ZnPg%3D%3D" alt="Khamsat"></a>
+    <a href="https://wa.me/201202546653"><img src="https://img.shields.io/badge/WhatsApp-003543?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=33DD2D" alt="WhatsApp"></a>
+    <a href="https://www.x.com/AmrElshabr43803"><img src="https://img.shields.io/badge/X-003543?style=for-the-badge&amp;logo=x&amp;logoColor=FFFFFF" alt="X"></a>
+    <a href="mailto:amrelshabrawy.dev@gmail.com"><img src="https://img.shields.io/badge/Email-003543?style=for-the-badge&amp;logo=gmail&amp;logoColor=F1184C" alt="Email"></a>
+  </p>
+
+  <p>Need a fast, SEO-ready website or web app in Arabic &amp; English? <a href="https://amrelshabrawydev.github.io/contact">Let's talk</a>.</p>
 </div>
-
----
-
-### 🤝 Get in Touch
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/AmrElshabrawyDev) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmrElshabrawyDev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amr-elshabrawy-dev) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrelshabrawy.dev@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201202546653) [![Twitter](https://img.shields.io/badge/Twitter-000010?style=for-the-badge&logo=x&logoColor=white)](https://www.x.com/@AmrElshabr43803)
-
-</div>
-
----
-
-  <div align="center">
-    <h1 style="color: #2ea44f;">👨‍💻 AMR ELSHABRAWY</h1>
-      <img src="./assets/amr.png" alt="Amr Elshabrawy Logo" width="200">
-      <p style="color: #586069;">
-        Created with 💚 by <strong><a href="https://github.com/AmrElshabrawyDev">AMR ELSHABRAWY</a></strong> 🌟 &copy; 2025
-      </p>
-  </div>
-
----

@@ -98,10 +98,11 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm table --check && pnpm test",
     "package": "vsce package --no-dependencies",
     "publish:vscode": "vsce publish --no-dependencies",
-    "publish:openvsx": "ovsx publish --no-dependencies"
+    "publish:openvsx": "ovsx publish --no-dependencies",
+    "table": "node scripts/contrast-table.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
