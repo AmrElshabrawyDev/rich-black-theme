@@ -339,7 +339,7 @@
     "commandCenter.activeForeground": "#9BA8CF90",
     "commandCenter.background": "#121726",
     "commandCenter.activeBackground": "#1A213760",
-    "commandCenter.border": "#33416Bcc",
+    "commandCenter.border": "#33416BCC",
     "commandCenter.inactiveBorder": "#080A11",
     "commandCenter.activeBorder": "#33416B",
     // Notification colors

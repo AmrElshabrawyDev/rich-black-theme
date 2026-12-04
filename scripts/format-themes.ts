@@ -6,7 +6,8 @@
 //   - top-level keys in one order: $schema, name, type, semanticHighlighting,
 //     colors, semanticTokenColors, tokenColors
 //   - "colors" grouped and ordered like VS Code's theme color reference
-//     (scripts/color-sections.json), each group under a "// <title>" comment;
+//     (scripts/color-sections.json), each group under a "// <title>" comment
+//     (no blank lines between groups);
 //     colors from extensions (not in that list) come last
 //   - semantic tokens sorted by name; token rules keep their order (it can
 //     decide which rule wins), with keys in the order name, scope, settings
@@ -63,7 +64,7 @@ function colorsBlock(colors: Record<string, string>, label: string): string {
         ...ids.map((id) => `${indent(2)}${str(id)}: ${str(hex(colors[id] ?? "", `${label} colors.${id}`))}`),
       ].join(",\n"),
     )
-    .join(",\n\n")
+    .join(",\n")
     // A comment line ends without a comma; the line before it keeps its comma
     .replace(/(\/\/ [^\n]*),\n/g, "$1\n");
   return `{\n${body}\n${indent(1)}}`;
