@@ -25,22 +25,32 @@
 
 <details>
 <summary><strong>Rich Github</strong> preview</summary>
-<img width="100%" src="./assets/rich-github.jpg" alt="Rich Github theme: a TypeScript file in VS Code">
+<img width="100%" src="./assets/rich-github.jpg" alt="Rich Github theme: a TypeScript file, the file explorer and the terminal in VS Code">
 </details>
 
 <details>
 <summary><strong>Rich Night Owl</strong> preview</summary>
-<img width="100%" src="./assets/night-owl.jpg" alt="Rich Night Owl theme: a TypeScript file in VS Code">
+<img width="100%" src="./assets/night-owl.jpg" alt="Rich Night Owl theme: a TypeScript file, the file explorer and the terminal in VS Code">
 </details>
 
 <details>
 <summary><strong>Rich Blue</strong> preview</summary>
-<img width="100%" src="./assets/rich-blue.jpg" alt="Rich Blue theme: a TypeScript file in VS Code">
+<img width="100%" src="./assets/rich-blue.jpg" alt="Rich Blue theme: a TypeScript file, the file explorer and the terminal in VS Code">
 </details>
 
 <details>
 <summary><strong>Rich Dark</strong> preview</summary>
-<img width="100%" src="./assets/rich-dark.jpg" alt="Rich Dark theme: a TypeScript file in VS Code">
+<img width="100%" src="./assets/rich-dark.jpg" alt="Rich Dark theme: a TypeScript file, the file explorer and the terminal in VS Code">
+</details>
+
+<details>
+<summary><strong>Rich Golden</strong> preview</summary>
+<img width="100%" src="./assets/rich-golden.jpg" alt="Rich Golden theme: a TypeScript file, the file explorer and the terminal in VS Code">
+</details>
+
+<details>
+<summary><strong>Rich Cosmic Night</strong> preview</summary>
+<img width="100%" src="./assets/rich-cosmic-night.jpg" alt="Rich Cosmic Night theme: a TypeScript file, the file explorer and the terminal in VS Code">
 </details>
 
 ### Readable, and tested
