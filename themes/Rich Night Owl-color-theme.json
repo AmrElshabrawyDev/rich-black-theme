@@ -698,7 +698,7 @@
         "entity.name.type"
       ],
       "settings": {
-        "foreground": "#D6DEEB",
+        "foreground": "#FFCB8B",
         "fontStyle": ""
       }
     },
@@ -1116,7 +1116,7 @@
         "entity.other.inherited-class"
       ],
       "settings": {
-        "foreground": "#D6DEEB"
+        "foreground": "#C5E478"
       }
     },
     {
