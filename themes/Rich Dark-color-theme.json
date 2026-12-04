@@ -7,7 +7,6 @@
     // Contrast colors
     "contrastActiveBorder": "#00000000",
     "contrastBorder": "#00000000",
-
     // Base colors
     "focusBorder": "#33416B",
     "foreground": "#9BA8CF",
@@ -18,11 +17,9 @@
     "errorForeground": "#C13838",
     "icon.foreground": "#9BA8CFAA",
     "sash.hoverBorder": "#3A7FFF50",
-
     // Window border
     "window.activeBorder": "#3A7FFF",
     "window.inactiveBorder": "#080A11",
-
     // Text colors
     "textBlockQuote.background": "#3398DB34",
     "textBlockQuote.border": "#3398DBB9",
@@ -32,10 +29,8 @@
     "textPreformat.foreground": "#C9A022",
     "textPreformat.background": "#362F2A",
     "textSeparator.foreground": "#3A7FFF",
-
     // Action colors
     "toolbar.hoverBackground": "#505B7C60",
-
     // Button control
     "button.background": "#3A7FFF80",
     "button.foreground": "#AAC8FF",
@@ -46,13 +41,11 @@
     "button.secondaryBackground": "#1D263E",
     "button.secondaryHoverBackground": "#222C49",
     "checkbox.foreground": "#BEC6DF",
-
     // Dropdown control
     "dropdown.background": "#161C2F",
     "dropdown.listBackground": "#161C2F",
     "dropdown.border": "#2E3857",
     "dropdown.foreground": "#BEC6DF",
-
     // Input control
     "input.background": "#161C2F",
     "input.border": "#2E3857",
@@ -68,20 +61,16 @@
     "inputValidation.infoBorder": "#3A7FFF",
     "inputValidation.warningBackground": "#1A2137",
     "inputValidation.warningBorder": "#C9A022",
-
     // Scrollbar control
     "scrollbar.shadow": "#00000066",
     "scrollbarSlider.activeBackground": "#BEC6DF4D",
     "scrollbarSlider.background": "#BEC6DF26",
     "scrollbarSlider.hoverBackground": "#BEC6DF33",
-
     // Badge
     "badge.foreground": "#0E121E",
     "badge.background": "#3A7FFF",
-
     // Progress bar
     "progressBar.background": "#C9A022",
-
     // Lists and trees
     "list.activeSelectionBackground": "#2A365A73",
     "list.activeSelectionForeground": "#BEC6DF",
@@ -97,7 +86,6 @@
     "list.errorForeground": "#C13838",
     "list.warningForeground": "#C9A022",
     "tree.indentGuidesStroke": "#505B7C70",
-
     // Activity Bar
     "activityBar.background": "#121726",
     "activityBar.dropBorder": "#505B7C33",
@@ -113,11 +101,9 @@
     "activityBarTop.activeBorder": "#3A7FFF",
     "activityBarTop.inactiveForeground": "#505B7C",
     "activityBarTop.dropBorder": "#505B7C33",
-
     // Profiles
     "profileBadge.background": "#3A7FFF",
     "profileBadge.foreground": "#121726",
-
     // Side Bar
     "sideBar.background": "#0E121E",
     "sideBar.foreground": "#BEC6DF",
@@ -128,7 +114,6 @@
     "sideBarSectionHeader.border": "#080A11",
     "sideBarStickyScroll.background": "#0B0E17",
     "sideBarStickyScroll.shadow": "#00000066",
-
     // Minimap
     "minimap.findMatchHighlight": "#3A7FFFE6",
     "minimap.selectionHighlight": "#3A7FFFE6",
@@ -139,7 +124,6 @@
     "minimapGutter.addedBackground": "#37AE6F",
     "minimapGutter.modifiedBackground": "#3398DB",
     "minimapGutter.deletedBackground": "#C13838",
-
     // Editor Groups & Tabs
     "editorGroup.border": "#080A11",
     "editorGroup.dropBackground": "#3A7FFF15",
@@ -162,7 +146,6 @@
     "tab.hoverBackground": "#121726",
     "tab.unfocusedHoverBackground": "#121726",
     "tab.hoverForeground": "#3A7FFF",
-
     // Editor colors
     "editor.background": "#121726",
     "editor.foreground": "#BEC6DF",
@@ -231,7 +214,6 @@
     "editorGutter.addedBackground": "#37AE6FCC",
     "editorGutter.deletedBackground": "#C13838CC",
     "editorGutter.commentRangeForeground": "#1A2137",
-
     // Diff editor colors
     "diffEditor.insertedTextBackground": "#37AE6F26",
     "diffEditor.insertedTextBorder": "#00000000",
@@ -247,7 +229,6 @@
     "diffEditorOverview.removedForeground": "#C1383830",
     "diffEditor.move.border": "#C9A0224D",
     "diffEditor.moveActive.border": "#C9A022B3",
-
     // Editor widget colors
     "editorWidget.background": "#1A2137",
     "editorWidget.border": "#222C49",
@@ -270,7 +251,6 @@
     "editorMarkerNavigationError.background": "#C1383890",
     "editorMarkerNavigationWarning.background": "#C9A02290",
     "editorMarkerNavigationInfo.background": "#3398DB90",
-
     // Peek view colors
     "peekView.border": "#080A11",
     "peekViewEditor.background": "#191F34",
@@ -287,7 +267,6 @@
     "peekViewTitleDescription.foreground": "#BEC6DF",
     "peekViewTitleLabel.foreground": "#BEC6DF",
     "peekViewEditorStickyScroll.background": "#171D30",
-
     // Merge conflicts colors
     "merge.currentHeaderBackground": "#37AE6F80",
     "merge.currentContentBackground": "#37AE6F30",
@@ -297,7 +276,6 @@
     "merge.commonContentBackground": "#C9A02230",
     "merge.commonHeaderBackground": "#C9A02280",
     "editorOverviewRuler.incomingContentForeground": "#37AE6F80",
-
     // Panel colors
     "panel.background": "#101522",
     "panel.border": "#080A11",
@@ -310,7 +288,6 @@
     "panelSectionHeader.background": "#151B2C",
     "panelSectionHeader.foreground": "#BEC6DF",
     "panelSectionHeader.border": "#080A11",
-
     // Status Bar colors
     "statusBar.background": "#121726",
     "statusBar.foreground": "#9BA8CF80",
@@ -343,14 +320,12 @@
     "statusBarItem.offlineBackground": "#CC71BC",
     "statusBarItem.offlineForeground": "#2E1028",
     "statusBarItem.offlineHoverBackground": "#D384C5",
-
     // Title Bar colors
     "titleBar.activeBackground": "#0B0E18",
     "titleBar.activeForeground": "#505B7C",
     "titleBar.inactiveBackground": "#0B0E18",
     "titleBar.inactiveForeground": "#505B7C",
     "titleBar.border": "#080A11",
-
     // Menu Bar colors
     "menubar.selectionForeground": "#9BA8CF",
     "menubar.selectionBackground": "#1A2137",
@@ -359,16 +334,14 @@
     "menu.selectionForeground": "#F2F3F7",
     "menu.separatorBackground": "#080A1165",
     "menu.border": "#080A11",
-
     // Command Center colors
     "commandCenter.foreground": "#505B7C",
     "commandCenter.activeForeground": "#9BA8CF90",
     "commandCenter.background": "#121726",
     "commandCenter.activeBackground": "#1A213760",
-    "commandCenter.border": "#080A11",
+    "commandCenter.border": "#33416Bcc",
     "commandCenter.inactiveBorder": "#080A11",
     "commandCenter.activeBorder": "#33416B",
-
     // Notification colors
     "notificationCenter.border": "#080A11",
     "notificationCenterHeader.foreground": "#BEC6DF",
@@ -381,7 +354,6 @@
     "notificationsErrorIcon.foreground": "#C13838",
     "notificationsWarningIcon.foreground": "#D26D32",
     "notificationsInfoIcon.foreground": "#3398DB",
-
     // Extensions colors
     "extensionButton.prominentForeground": "#BEC6DF",
     "extensionButton.prominentBackground": "#3A7FFF9D",
@@ -389,7 +361,6 @@
     "extensionButton.background": "#3A7FFF80",
     "extensionButton.foreground": "#AAC8FF",
     "extensionButton.hoverBackground": "#3A7FFF99",
-
     // Quick picker colors
     "pickerGroup.border": "#080A11",
     "pickerGroup.foreground": "#BEC6DF",
@@ -399,13 +370,11 @@
     "quickInputList.focusForeground": "#F2F3F7",
     "quickInputList.focusIconForeground": "#505B7C",
     "quickInputTitle.background": "#0E121E",
-
     // Keybinding label colors
     "keybindingLabel.background": "#1A2137",
     "keybindingLabel.foreground": "#717FAC",
     "keybindingLabel.border": "#444F73",
     "keybindingLabel.bottomBorder": "#444F73",
-
     // Integrated Terminal colors
     "terminal.background": "#121726",
     "terminal.foreground": "#BEC6DF",
@@ -430,7 +399,6 @@
     "terminalCursor.background": "#121726",
     "terminalCursor.foreground": "#C9A022",
     "terminalStickyScrollHover.background": "#171D30",
-
     // Debug colors
     "debugToolBar.background": "#182038",
     "debugTokenExpression.name": "#3398DB",
@@ -438,7 +406,6 @@
     "debugTokenExpression.string": "#37AE6F",
     "debugTokenExpression.boolean": "#CC71BC",
     "debugTokenExpression.number": "#D26D32",
-
     // Welcome page colors
     "welcomePage.progress.background": "#1A2137",
     "welcomePage.progress.foreground": "#3A7FFF",
@@ -446,7 +413,6 @@
     "welcomePage.tileHoverBackground": "#9BA8CF20",
     "welcomePage.tileBorder": "#9BA8CF20",
     "walkThrough.embeddedEditorBackground": "#121726",
-
     // Git colors
     "gitDecoration.addedResourceForeground": "#37AE6F",
     "gitDecoration.modifiedResourceForeground": "#3398DB",
@@ -456,18 +422,15 @@
     "gitDecoration.ignoredResourceForeground": "#505B7C",
     "gitDecoration.conflictingResourceForeground": "#3A7FFF",
     "gitDecoration.submoduleResourceForeground": "#CC71BC",
-
     // Settings Editor colors
     "settings.headerForeground": "#3A7FFF",
     "settings.modifiedItemIndicator": "#3A7FFF",
-
     // Breadcrumbs colors
     "breadcrumb.foreground": "#BEC6DF",
     "breadcrumb.background": "#121726",
     "breadcrumb.focusForeground": "#FFFFFF",
     "breadcrumb.activeSelectionForeground": "#BEC6DF",
     "breadcrumbPicker.background": "#1A2137",
-
     // Debug Icons colors
     "debugIcon.breakpointForeground": "#C13838",
     "debugIcon.breakpointDisabledForeground": "#C1383880",
@@ -485,7 +448,6 @@
     "debugConsole.infoForeground": "#3398DB",
     "debugConsole.warningForeground": "#C9A022",
     "debugConsole.errorForeground": "#C13838",
-
     // Chart colors
     "charts.foreground": "#BEC6DF",
     "charts.lines": "#BEC6DF",
@@ -495,7 +457,6 @@
     "charts.orange": "#D26D32",
     "charts.green": "#37AE6F",
     "charts.purple": "#CC71BC",
-
     // Extension colors (used only when that extension is installed)
     "errorLens.errorForeground": "#C1383899",
     "errorLens.hintForeground": "#3398DB99",
