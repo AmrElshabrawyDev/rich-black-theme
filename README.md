@@ -6,8 +6,7 @@
   <p>Six dark color themes for VS Code and the editors built on it: Rich Github, Night Owl, Blue, Dark, Golden and Cosmic Night. Every theme is tested so its code text, comments and line numbers stay readable.</p>
 
   <p>
-    <a href="https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme"><img src="https://img.shields.io/visual-studio-marketplace/v/rich-black-theme.amr-rich-black-theme?style=flat-square&amp;label=Marketplace" alt="Marketplace version"></a>
-    <a href="https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme"><img src="https://img.shields.io/visual-studio-marketplace/i/rich-black-theme.amr-rich-black-theme?style=flat-square&amp;label=installs" alt="Marketplace installs"></a>
+    <a href="https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme"><img src="https://img.shields.io/badge/VS_Code_Marketplace-Install-0078D4?style=flat-square" alt="Install from the VS Code Marketplace"></a>
     <a href="https://github.com/AmrElshabrawyDev/rich-black-theme/actions/workflows/test.yml"><img src="https://github.com/AmrElshabrawyDev/rich-black-theme/actions/workflows/test.yml/badge.svg?branch=main" alt="Tests"></a>
   </p>
 </div>
