@@ -3,6 +3,12 @@
 All notable changes to the "Amr Rich Theme" extension (`rich-black-theme.amr-rich-black-theme`) will be documented in this file.
 This format is based on [Keep a Changelog].
 
+## [Unreleased]
+
+### Changed 🔄
+
+- README: an Open VSX badge and link, full-window previews with the terminal, and a section on [amr-dotfiles](https://github.com/AmrElshabrawyDev/amr-dotfiles), the terminal setup in the previews
+
 ## [1.6.0] - 2026-12-04 ✨
 
 ### Added in 1.6.0 🎉

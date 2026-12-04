@@ -7,6 +7,7 @@
 
   <p>
     <a href="https://marketplace.visualstudio.com/items?itemName=rich-black-theme.amr-rich-black-theme"><img src="https://img.shields.io/badge/VS_Code_Marketplace-Install-0078D4?style=flat-square" alt="Install from the VS Code Marketplace"></a>
+    <a href="https://open-vsx.org/extension/rich-black-theme/amr-rich-black-theme"><img src="https://img.shields.io/open-vsx/v/rich-black-theme/amr-rich-black-theme?style=flat-square&amp;label=Open%20VSX&amp;color=a60ee5" alt="Open VSX version"></a>
     <a href="https://github.com/AmrElshabrawyDev/rich-black-theme/actions/workflows/test.yml"><img src="https://github.com/AmrElshabrawyDev/rich-black-theme/actions/workflows/test.yml/badge.svg?branch=main" alt="Tests"></a>
   </p>
 </div>
@@ -23,8 +24,39 @@
 | **Rich Cosmic Night** | Near-black background, azure, purple and mint accents |
 
 <p align="center">
-  <img width="100%" src="./assets/preview.jpg" alt="All six themes, one under the other: Rich Blue, Rich Dark, Rich Night Owl, Rich Github, Rich Golden and Rich Cosmic Night, each showing a TypeScript file and the file explorer in VS Code">
+  <img width="100%" src="./assets/preview.jpg" alt="All six themes, one under the other: Rich Blue, Rich Dark, Rich Night Owl, Rich Github, Rich Golden and Rich Cosmic Night, each showing a TypeScript file, the file explorer and the terminal in VS Code">
 </p>
+
+### The terminal in the previews
+
+The prompt in every preview comes from
+**[amr-dotfiles](https://github.com/AmrElshabrawyDev/amr-dotfiles)**, my setup
+for zsh, bash and PowerShell, built on Rich Github's terminal colors. If you
+like the terminal as much as the theme, it is yours to use:
+
+- **One look in three shells**: Powerlevel10k in zsh, starship in bash and
+  oh-my-posh in PowerShell, fed by one palette file, with a matching Windows
+  Terminal scheme
+- **Fast**: on Windows, a new zsh tab shows the prompt in 74 ms (599 ms before)
+- **Works with the editor**: VS Code's shell integration loads into zsh, so the
+  editor, and AI agents running commands in it, know when a command has finished
+- **Safe to try**: the installer backs up every file it replaces, has
+  `--dry-run`, and `--restore` puts everything back
+
+<p align="center">
+  <a href="https://github.com/AmrElshabrawyDev/amr-dotfiles"><img width="100%" src="https://raw.githubusercontent.com/AmrElshabrawyDev/amr-dotfiles/main/docs/screenshots/cover.png" alt="amr-dotfiles: the same prompt in zsh, bash and PowerShell, with fastfetch, in Windows Terminal"></a>
+</p>
+
+See [Getting started](https://github.com/AmrElshabrawyDev/amr-dotfiles#getting-started)
+for what it needs, then preview the changes before installing:
+
+```bash
+git clone https://github.com/AmrElshabrawyDev/amr-dotfiles.git ~/.config/amr-dotfiles
+```
+
+```bash
+cd ~/.config/amr-dotfiles && ./install.sh --zsh --dry-run
+```
 
 ### Readable, and tested
 
@@ -65,8 +97,9 @@ code --install-extension rich-black-theme.amr-rich-black-theme
 
 ### Cursor, Antigravity, VSCodium and other VS Code-based editors
 
-Search for **Amr Rich Theme** in the editor's Extensions view. These editors may
-use a different extension store than VS Code; if the theme is not listed there:
+Search for **Amr Rich Theme** in the editor's Extensions view. Many of these
+editors use [Open VSX](https://open-vsx.org/extension/rich-black-theme/amr-rich-black-theme),
+where the theme is published too. If it is not listed in yours:
 
 1. Download the `.vsix` file from the [latest release](https://github.com/AmrElshabrawyDev/rich-black-theme/releases/latest).
 2. In the editor, open the Command Palette (`Ctrl+Shift+P`) and run **Extensions: Install from VSIX...**
@@ -84,12 +117,6 @@ themes. Or set it in `settings.json`, using one of these exact names:
   "workbench.colorTheme": "Rich Github"
 }
 ```
-
-### The same colors in your terminal
-
-Rich Github's terminal colors are the base of
-[amr-dotfiles](https://github.com/AmrElshabrawyDev/amr-dotfiles): one prompt and
-one palette for zsh, bash and PowerShell, with a matching Windows Terminal scheme.
 
 ## Recommended settings
 
