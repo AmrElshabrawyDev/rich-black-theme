@@ -1,7 +1,20 @@
 # Change Log 🚀
 
-All notable changes to the "rich-dark-theme" extension will be documented in this file.
+All notable changes to the "Amr Rich Theme" extension (`rich-black-theme.amr-rich-black-theme`) will be documented in this file.
 This format is based on [Keep a Changelog].
+
+## [1.5.0] - 2026-12-04 ✨
+
+### Changed in 1.5.0 🔄
+
+- Comments and line numbers are easier to read: raised to at least 3:1 contrast in Rich Blue, Rich Dark, Rich Golden and Rich Night Owl (line numbers only), keeping each color's hue
+- README rewritten: a contrast table measured from the theme files, correct theme names and install commands, steps for Cursor, Antigravity, VSCodium and other VS Code-based editors, and fresh previews for all six themes
+- Links in the extension's manifest point to the current GitHub account
+
+### Added in 1.5.0 🎉
+
+- Published on Open VSX, and each release on GitHub carries the `.vsix` file
+- Tests for every theme (text 4.5:1, comments and line numbers 3:1), run on each push
 
 ## [1.4.1] - 2025-06-08 ✨
 
