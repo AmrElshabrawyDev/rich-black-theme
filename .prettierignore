@@ -1,4 +1,4 @@
-# The theme files keep their own layout (they hold comments; a reformat would
-# touch every line). Their colors are checked by the tests instead.
+# The theme files have their own layout (section comments, one color per
+# line), written by `pnpm themes` and checked by `pnpm check`.
 themes/
 pnpm-lock.yaml

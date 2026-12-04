@@ -4,219 +4,259 @@
   "type": "dark",
   "semanticHighlighting": true,
   "colors": {
-    // Contrast Colors - Colors determining the contrast ratio of UI elements.
-    "contrastBorder": "#292e42",
-    // Base Colors - Basic colors used throughout the UI.
-    "focusBorder": "#292e42",
+    // Contrast colors
+    "contrastBorder": "#292E42",
+
+    // Base colors
+    "focusBorder": "#292E42",
     "foreground": "#FFF6C2",
     "widget.shadow": "#000814",
     "selection.background": "#FFD60A",
-    "errorForeground": "#f47CC4",
-    // Window Border - The theme colors for VS Code window border.
+    "errorForeground": "#F47CC4",
+    "icon.foreground": "#FFF6C2",
+
+    // Window border
     "window.activeBorder": "#FFD60A",
     "window.inactiveBorder": "#000814",
-    // Text Colors - Colors for text elements such as descriptions or labels.
-    "textCodeBlock.background": "#292e42",
-    // Button Control - A set of colors for button widgets such as Open Folder button in the Explorer of a new window.
+
+    // Text colors
+    "textCodeBlock.background": "#292E42",
+
+    // Button control
     "button.background": "#FFD60A80",
-    "button.foreground": "#ffffff",
-    "button.hoverBackground": "#FFD60Acc",
-    // Dropdown Control - A set of colors for all dropdown widgets such as in the Integrated Terminal or the Output panel.
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#FFD60ACC",
+
+    // Dropdown control
     "dropdown.background": "#000814",
     "dropdown.border": "#FFD60A80",
-    "dropdown.foreground": "#ffffffcc",
-    // Input Control - Colors for input controls such as in the Search view or the Find/Replace dialog.
+    "dropdown.foreground": "#FFFFFFCC",
+
+    // Input control
     "input.background": "#000A1B",
     "input.border": "#FFD60A",
     "input.foreground": "#FFF6C2",
     "input.placeholderForeground": "#FFD60A80",
     "inputOption.activeBorder": "#FFF6C2",
-    "inputValidation.errorBackground": "#f47CC4f2",
-    "inputValidation.errorBorder": "#f47CC4",
-    "inputValidation.infoBackground": "#FFD60Af2",
+    "inputValidation.errorBackground": "#F47CC4F2",
+    "inputValidation.errorBorder": "#F47CC4",
+    "inputValidation.infoBackground": "#FFD60AF2",
     "inputValidation.infoBorder": "#FFD60A",
-    "inputValidation.warningBackground": "#FFC300f2",
+    "inputValidation.warningBackground": "#FFC300F2",
     "inputValidation.warningBorder": "#FFC300",
-    // Scrollbar Control - Colors for the scroll bar control.
+
+    // Scrollbar control
     "scrollbar.shadow": "#000A1B",
     "scrollbarSlider.activeBackground": "#FFD60A80",
     "scrollbarSlider.background": "#FFD60A80",
     "scrollbarSlider.hoverBackground": "#FFD60A80",
-    // Badge - Badges are small information labels, e.g. for search results count.
+
+    // Badge
+    "badge.foreground": "#FFFFFF",
     "badge.background": "#FFD60A",
-    "badge.foreground": "#ffffff",
-    // Progress Bar - Colors for the progress bar widget.
+
+    // Progress bar
     "progressBar.background": "#C8A7F1",
-    // Lists and Trees - Colors for list and trees like the File Explorer. An active list/tree has keyboard focus, an inactive does not.
+
+    // Lists and trees
     "list.activeSelectionBackground": "#FFD60A80",
-    "list.activeSelectionForeground": "#ffffff",
+    "list.activeSelectionForeground": "#FFFFFF",
     "list.dropBackground": "#000814",
-    "list.errorForeground": "#f47CC4",
     "list.focusBackground": "#FFD60A40",
-    "list.focusForeground": "#ffffff",
-    "list.highlightForeground": "#ffffff",
+    "list.focusForeground": "#FFFFFF",
+    "list.highlightForeground": "#FFFFFF",
     "list.hoverBackground": "#FFD60A40",
-    "list.hoverForeground": "#ffffff",
+    "list.hoverForeground": "#FFFFFF",
     "list.inactiveSelectionBackground": "#FFD60A80",
-    "list.inactiveSelectionForeground": "#ffffff",
-    "list.invalidItemForeground": "#f47CC4",
+    "list.inactiveSelectionForeground": "#FFFFFF",
+    "list.invalidItemForeground": "#F47CC4",
+    "list.errorForeground": "#F47CC4",
     "list.warningForeground": "#FFC300",
     "tree.indentGuidesStroke": "#FFD60A80",
-    // Activity Bar - The Activity Bar is displayed either on the far left or right of the workbench and allows fast switching between views of the Side Bar.
+
+    // Activity Bar
     "activityBar.background": "#000A1B",
-    "activityBar.activeBackground": "#FFD60A40",
-    "activityBar.activeBorder": "#FFD60A",
-    "activityBar.activeFocusBorder": "#FFD60A",
-    "activityBar.border": "#FFD60A80",
     "activityBar.foreground": "#FFD60A",
+    "activityBar.border": "#FFD60A80",
     "activityBarBadge.background": "#FFD60A",
-    "activityBarBadge.foreground": "#ffffff",
-    // Side Bar - The Side Bar contains views like the Explorer and Search.
+    "activityBarBadge.foreground": "#FFFFFF",
+    "activityBar.activeBorder": "#FFD60A",
+    "activityBar.activeBackground": "#FFD60A40",
+    "activityBar.activeFocusBorder": "#FFD60A",
+
+    // Side Bar
     "sideBar.background": "#000A1B",
-    "sideBar.border": "#FFD60A80",
     "sideBar.foreground": "#FFF6C2",
+    "sideBar.border": "#FFD60A80",
+    "sideBarTitle.foreground": "#FFD60A",
     "sideBarSectionHeader.background": "#000814",
     "sideBarSectionHeader.foreground": "#FFD60A",
-    "sideBarTitle.foreground": "#FFD60A",
-    // Minimap - The Minimap shows a minified version of the current file.
+
+    // Minimap
     "minimap.findMatchHighlight": "#FFD60A80",
-    "minimap.selectionHighlight": "#292e4280",
-    // Editor Groups & Tabs - Editor Groups are the containers of editors. Tabs are displayed in the editor title area.
+    "minimap.selectionHighlight": "#292E4280",
+
+    // Editor Groups & Tabs
     "editorGroup.border": "#FFD60A80",
     "editorGroup.dropBackground": "#FFD60A73",
-    "editorGroup.emptyBackground": "#000814",
     "editorGroupHeader.noTabsBackground": "#000814",
     "editorGroupHeader.tabsBackground": "#000A1B",
     "editorGroupHeader.tabsBorder": "#FFD60A44",
+    "editorGroup.emptyBackground": "#000814",
     "tab.activeBackground": "#000814",
-    "tab.activeBorder": "#000814",
-    "tab.activeBorderTop": "#FFD60Acc",
     "tab.activeForeground": "#FFF6C2",
     "tab.border": "#FFD60A80",
-    "tab.hoverBackground": "#FFD60A40",
-    "tab.hoverForeground": "#FFF6C2",
-    "tab.inactiveBackground": "#000A1B",
-    "tab.inactiveForeground": "#FFF6C2cc",
-    "tab.lastPinnedBorder": "#000A1B",
+    "tab.activeBorder": "#000814",
     "tab.unfocusedActiveBorder": "#000A1B",
+    "tab.activeBorderTop": "#FFD60ACC",
+    "tab.lastPinnedBorder": "#000A1B",
+    "tab.inactiveBackground": "#000A1B",
+    "tab.inactiveForeground": "#FFF6C2CC",
     "tab.unfocusedActiveForeground": "#FFD60A",
     "tab.unfocusedInactiveForeground": "#FFD60A",
-    // Editor Colors - The most prominent editor colors are the token colors used for syntax highlighting and are based on the language grammar installed.
+    "tab.hoverBackground": "#FFD60A40",
+    "tab.hoverForeground": "#FFF6C2",
+
+    // Editor colors
     "editor.background": "#000814",
-    "editor.findMatchBackground": "#FFD60A44",
-    "editor.findMatchHighlightBackground": "#1FC7FF22",
-    "editor.findMatchHighlightBorder": "#ffffff33",
-    "editor.findRangeHighlightBackground": "#1FC7FF40",
-    "editor.findMatchBorder": "#FFD60A",
     "editor.foreground": "#FFF6C2",
-    "editor.hoverHighlightBackground": "#C8A7F140",
-    "editor.inactiveSelectionBackground": "#C8A7F15a",
-    "editor.lineHighlightBackground": "#FFD60A40",
-    "editor.lineHighlightBorder": "#FFD60A20",
-    "editor.rangeHighlightBackground": "#C8A7F140",
-    "editor.rangeHighlightBorder": "#ffffff33",
-    "editor.selectionBackground": "#292e42",
+    "editorLineNumber.foreground": "#4D6071",
+    "editorLineNumber.activeForeground": "#FFF6C2",
+    "editorCursor.foreground": "#FFF6C2",
+    "editor.selectionBackground": "#292E42",
+    "editor.inactiveSelectionBackground": "#C8A7F15A",
     "editor.selectionHighlightBackground": "#FFD60A79",
-    "editor.selectionHighlightBorder": "#ffffff33",
+    "editor.selectionHighlightBorder": "#FFFFFF33",
     "editor.wordHighlightBackground": "#C8A7F133",
     "editor.wordHighlightBorder": "#C8A7F1",
-    "editor.wordHighlightStrongBackground": "#f47CC433",
+    "editor.wordHighlightStrongBackground": "#F47CC433",
     "editor.wordHighlightStrongBorder": "#C8A7F1",
+    "editor.findMatchBackground": "#FFD60A44",
+    "editor.findMatchHighlightBackground": "#1FC7FF22",
+    "editor.findRangeHighlightBackground": "#1FC7FF40",
+    "editor.findMatchBorder": "#FFD60A",
+    "editor.findMatchHighlightBorder": "#FFFFFF33",
+    "editor.hoverHighlightBackground": "#C8A7F140",
+    "editor.lineHighlightBackground": "#FFD60A40",
+    "editor.lineHighlightBorder": "#FFD60A20",
+    "editorLink.activeForeground": "#1FC7FF",
+    "editor.rangeHighlightBackground": "#C8A7F140",
+    "editor.rangeHighlightBorder": "#FFFFFF33",
+    "editorWhitespace.foreground": "#FFFFFF1A",
+    "editorIndentGuide.background1": "#FFD60A40",
+    "editorIndentGuide.activeBackground1": "#FFD60ACC",
+    "editorRuler.foreground": "#FFD60A60",
     "editorBracketMatch.background": "#FFD60A44",
     "editorBracketMatch.border": "#FFD60A",
-    "editorCursor.foreground": "#FFF6C2",
-    "editorError.foreground": "#f47CC4",
-    "editorGutter.addedBackground": "#00E0C2",
-    "editorGutter.deletedBackground": "#f47CC4",
-    "editorGutter.modifiedBackground": "#C8A7F1",
-    "editorIndentGuide.activeBackground1": "#FFD60Acc",
-    "editorIndentGuide.background1": "#FFD60A40",
-    "editorLineNumber.activeForeground": "#FFF6C2",
-    "editorLineNumber.foreground": "#4D6071",
-    "editorLink.activeForeground": "#1FC7FF",
-    "editorMarkerNavigation.background": "#000A1B",
-    "editorMarkerNavigationError.background": "#f47CC4",
-    "editorMarkerNavigationWarning.background": "#FFC300",
-    "editorRuler.foreground": "#FFD60A60",
+    "editorError.foreground": "#F47CC4",
     "editorWarning.foreground": "#FFC300",
-    "editorWhitespace.foreground": "#ffffff1a",
-    // Editor Widget Colors - The Editor widget is shown in front of the editor content. Examples are the Find/Replace dialog, the suggestion widget, and the editor hover.
+    "editorGutter.modifiedBackground": "#C8A7F1",
+    "editorGutter.addedBackground": "#00E0C2",
+    "editorGutter.deletedBackground": "#F47CC4",
+
+    // Editor widget colors
     "editorWidget.background": "#000A1B",
     "editorWidget.border": "#FFD60A",
     "editorWidget.resizeBorder": "#FFD60A",
     "editorSuggestWidget.background": "#000A1B",
     "editorSuggestWidget.border": "#FFD60A",
     "editorSuggestWidget.foreground": "#FFF6C2",
-    "editorSuggestWidget.highlightForeground": "#ffffff",
-    "editorSuggestWidget.selectedBackground": "#FFD60Acc",
-    "editorSuggestWidget.selectedIconForeground": "#ffffff",
+    "editorSuggestWidget.highlightForeground": "#FFFFFF",
+    "editorSuggestWidget.selectedBackground": "#FFD60ACC",
+    "editorSuggestWidget.selectedIconForeground": "#FFFFFF",
     "editorHoverWidget.background": "#000A1B",
     "editorHoverWidget.border": "#FFD60A",
-    // Peek View Colors - Peek views are used to show references and declarations as results of go to definition, peek definition and find references.
+    "debugExceptionWidget.background": "#000814",
+    "debugExceptionWidget.border": "#FFD60A",
+    "editorMarkerNavigation.background": "#000A1B",
+    "editorMarkerNavigationError.background": "#F47CC4",
+    "editorMarkerNavigationWarning.background": "#FFC300",
+
+    // Peek view colors
     "peekView.border": "#FFD60A",
     "peekViewEditor.background": "#000814",
-    "peekViewEditor.matchHighlightBackground": "#C8A7F15a",
+    "peekViewEditor.matchHighlightBackground": "#C8A7F15A",
     "peekViewResult.background": "#000814",
     "peekViewResult.fileForeground": "#FFD60A",
     "peekViewResult.lineForeground": "#FFD60A",
-    "peekViewResult.matchHighlightBackground": "#ffffffcc",
-    "peekViewResult.selectionBackground": "#292e42",
+    "peekViewResult.matchHighlightBackground": "#FFFFFFCC",
+    "peekViewResult.selectionBackground": "#292E42",
     "peekViewResult.selectionForeground": "#FFD60A",
     "peekViewTitle.background": "#000814",
     "peekViewTitleDescription.foreground": "#3D4C5A",
     "peekViewTitleLabel.foreground": "#FFD60A",
-    // Merge Conflicts Colors - Colors for merge conflicts.
-    "merge.border": "#FFD60A",
-    "merge.currentContentBackground": "#FFD60A33",
+
+    // Merge conflicts colors
     "merge.currentHeaderBackground": "#FFD60A66",
-    "merge.incomingContentBackground": "#C8A7F15a",
-    "merge.incomingHeaderBackground": "#C8A7F15a",
-    // Panel Colors - Panels are shown below the editor area and contain views like Output and Integrated Terminal.
+    "merge.currentContentBackground": "#FFD60A33",
+    "merge.incomingHeaderBackground": "#C8A7F15A",
+    "merge.incomingContentBackground": "#C8A7F15A",
+    "merge.border": "#FFD60A",
+
+    // Panel colors
     "panel.background": "#000A1B",
     "panel.border": "#FFD60A80",
     "panelTitle.activeBorder": "#FFD60A",
     "panelTitle.activeForeground": "#FFF6C2",
     "panelTitle.inactiveForeground": "#FFF6C280",
-    // Status Bar Colors - The Status Bar is shown in the bottom of the workbench.
+
+    // Status Bar colors
     "statusBar.background": "#000A1B",
+    "statusBar.foreground": "#FFF6C2",
     "statusBar.border": "#FFD60A80",
     "statusBar.debuggingBackground": "#000814",
     "statusBar.debuggingForeground": "#FFF6C2",
-    "statusBar.debuggingBorder": "#292e42",
-    "statusBar.foreground": "#FFF6C2",
-    "statusBar.noFolderBackground": "#000814",
+    "statusBar.debuggingBorder": "#292E42",
     "statusBar.noFolderForeground": "#FFD60A",
-    "statusBar.noFolderBorder": "#292e42",
+    "statusBar.noFolderBackground": "#000814",
+    "statusBar.noFolderBorder": "#292E42",
     "statusBarItem.activeBackground": "#000814",
     "statusBarItem.hoverBackground": "#000814",
     "statusBarItem.prominentBackground": "#000814",
     "statusBarItem.prominentHoverBackground": "#000814",
     "statusBarItem.remoteBackground": "#FFD60A",
-    "statusBarItem.remoteForeground": "#ffffff",
-    // Title Bar Colors - Colors for the Title Bar.
+    "statusBarItem.remoteForeground": "#FFFFFF",
+
+    // Title Bar colors
     "titleBar.activeBackground": "#000A1B",
     "titleBar.activeForeground": "#FFF6C2",
-    "titleBar.border": "#FFD60A80",
     "titleBar.inactiveBackground": "#000814",
     "titleBar.inactiveForeground": "#FFF6C2",
-    // Menu Bar Colors - Colors for the Menu Bar.
+    "titleBar.border": "#FFD60A80",
+
+    // Menu Bar colors
     "menu.background": "#000A1B",
     "menu.border": "#FFD60A80",
-    // Notification Colors - Colors for Notifications. Notifications slide in from the top of the workbench.
+
+    // Command Center colors
+    "commandCenter.foreground": "#FFF6C2CC",
+    "commandCenter.activeForeground": "#FFF6C2",
+    "commandCenter.background": "#000814",
+    "commandCenter.activeBackground": "#000A1B",
+    "commandCenter.border": "#FFD60A80",
+    "commandCenter.inactiveBorder": "#FFD60A80",
+    "commandCenter.activeBorder": "#FFD60ACC",
+
+    // Notification colors
     "notificationCenter.border": "#FFD60A",
-    "notificationLink.foreground": "#1FC7FF",
     "notificationToast.border": "#FFD60A",
+    "notifications.foreground": "#FFFFFFCC",
     "notifications.background": "#000A1B",
     "notifications.border": "#FFD60A",
-    "notifications.foreground": "#ffffffcc",
-    // Extensions Colors - Colors for the Extensions view.
-    "extensionButton.prominentBackground": "#FFD60Acc",
+    "notificationLink.foreground": "#1FC7FF",
+
+    // Extensions colors
     "extensionButton.prominentForeground": "#FFF6C2",
+    "extensionButton.prominentBackground": "#FFD60ACC",
     "extensionButton.prominentHoverBackground": "#FFD60A",
-    // Quick Picker Colors - Colors for the Quick Picker. The Quick Picker is the container for pickers like the Command Palette.
+
+    // Quick picker colors
     "pickerGroup.border": "#000814",
     "pickerGroup.foreground": "#C8A7F1",
-    // Integrated Terminal Colors - Colors for the Integrated Terminal.
+
+    // Integrated Terminal colors
+    "terminal.background": "#000A1B",
+    "terminal.foreground": "#FFF6C2",
     "terminal.ansiBlack": "#000A1B",
     "terminal.ansiBlue": "#FFD60A",
     "terminal.ansiBrightBlack": "#3D4C5A",
@@ -225,70 +265,69 @@
     "terminal.ansiBrightGreen": "#00E0C2",
     "terminal.ansiBrightMagenta": "#C8A7F1",
     "terminal.ansiBrightRed": "#FFD60A",
-    "terminal.ansiBrightWhite": "#ffffff",
+    "terminal.ansiBrightWhite": "#FFFFFF",
     "terminal.ansiBrightYellow": "#FFC300",
     "terminal.ansiCyan": "#1FC7FF",
     "terminal.ansiGreen": "#00E0C2",
     "terminal.ansiMagenta": "#C8A7F1",
-    "terminal.ansiRed": "#f47CC4",
-    "terminal.ansiWhite": "#ffffff",
+    "terminal.ansiRed": "#F47CC4",
+    "terminal.ansiWhite": "#FFFFFF",
     "terminal.ansiYellow": "#FFC300",
-    "terminal.background": "#000A1B",
-    "terminal.foreground": "#FFF6C2",
     "terminal.selectionBackground": "#3D4C5A",
     "terminalCursor.background": "#FFF6C2",
     "terminalCursor.foreground": "#FFF6C2",
-    // Debug Colors - Colors for the Debug view.
-    "debugExceptionWidget.background": "#000814",
-    "debugExceptionWidget.border": "#FFD60A",
+
+    // Debug colors
     "debugToolBar.background": "#000814",
-    "debugTokenExpression.boolean": "#C8A7F1",
     "debugTokenExpression.name": "#FFD60A",
-    "debugTokenExpression.number": "#FFD60A",
-    "debugTokenExpression.string": "#FFC300",
     "debugTokenExpression.value": "#00E0C2",
-    // Welcome Page Colors - Colors for the Welcome page.
+    "debugTokenExpression.string": "#FFC300",
+    "debugTokenExpression.boolean": "#C8A7F1",
+    "debugTokenExpression.number": "#FFD60A",
+
+    // Welcome page colors
     "walkThrough.embeddedEditorBackground": "#000814",
-    // Git Decoration Colors - Colors for Git decorations.
+
+    // Git colors
     "gitDecoration.addedResourceForeground": "#C8A7F1",
-    "gitDecoration.conflictingResourceForeground": "#FFC300cc",
-    "gitDecoration.deletedResourceForeground": "#f47CC490",
-    "gitDecoration.ignoredResourceForeground": "#3D4C5A",
     "gitDecoration.modifiedResourceForeground": "#FFD60A",
+    "gitDecoration.deletedResourceForeground": "#F47CC490",
     "gitDecoration.stageModifiedResourceForeground": "#FFD60A",
+    "gitDecoration.untrackedResourceForeground": "#00E0C2FF",
+    "gitDecoration.ignoredResourceForeground": "#3D4C5A",
+    "gitDecoration.conflictingResourceForeground": "#FFC300CC",
     "gitDecoration.submoduleResourceForeground": "#C8A7F1",
-    "gitDecoration.untrackedResourceForeground": "#00E0C2ff",
-    // Settings Editor Colors - Colors for the Settings Editor.
+
+    // Settings Editor colors
     "settings.headerForeground": "#FFD60A",
-    // Breadcrumbs Colors - Colors for Breadcrumbs.
-    "breadcrumb.activeSelectionForeground": "#FFF6C2",
-    "breadcrumb.background": "#000814",
-    "breadcrumb.focusForeground": "#ffffff",
+
+    // Breadcrumbs colors
     "breadcrumb.foreground": "#C8A7F1",
-    "breadcrumbPicker.background": "#000814",
-    // Symbol Icons Colors - Colors for Symbol Icons.
-    "icon.foreground": "#FFF6C2",
-    // Command Center Colors - Colors for the Command Center.
-    "commandCenter.activeBackground": "#000A1B",
-    "commandCenter.activeBorder": "#FFD60Acc",
-    "commandCenter.activeForeground": "#FFF6C2",
-    "commandCenter.background": "#000814",
-    "commandCenter.border": "#FFD60A80",
-    "commandCenter.foreground": "#FFF6C2cc",
-    "commandCenter.inactiveBorder": "#FFD60A80",
+    "breadcrumb.background": "#000814",
+    "breadcrumb.focusForeground": "#FFFFFF",
+    "breadcrumb.activeSelectionForeground": "#FFF6C2",
+    "breadcrumbPicker.background": "#000814"
   },
   "semanticTokenColors": {
     "class": {
-      "foreground": "#f47CC4",
+      "foreground": "#F47CC4",
       "fontStyle": "italic bold"
     },
     "class.decorator": {
       "foreground": "#C8A7F1",
       "fontStyle": "italic"
     },
+    "enum": {
+      "foreground": "#1FC7FF",
+      "fontStyle": "bold"
+    },
     "enumMember": {
       "foreground": "#1FC7FF",
       "fontStyle": "bold"
+    },
+    "function": {
+      "foreground": "#FFD60A",
+      "fontStyle": "italic bold"
     },
     "interface": {
       "foreground": "#00E0C2",
@@ -325,18 +364,9 @@
     "variable.defaultLibrary": {
       "foreground": "#C8A7F1",
       "fontStyle": "bold"
-    },
-    "function": {
-      "foreground": "#FFD60A",
-      "fontStyle": "italic bold"
-    },
-    "enum": {
-      "foreground": "#1FC7FF",
-      "fontStyle": "bold"
     }
   },
   "tokenColors": [
-    // Consolidated base font style rule
     {
       "scope": [
         "comment",
@@ -368,12 +398,12 @@
     },
     {
       "scope": [
-      "entity.name.class",
-      "variable.other.enummember"
+        "entity.name.class",
+        "variable.other.enummember"
       ],
       "settings": {
-      "foreground": "#1FC7FF",
-      "fontStyle": "bold"
+        "foreground": "#1FC7FF",
+        "fontStyle": "bold"
       }
     },
     {
@@ -390,27 +420,27 @@
     },
     {
       "scope": [
-      "invalid",
-      "keyword.operator", 
-      "constant.numeric.css",
-      "constant.numeric.decimal",
-      "constant.numeric.json",
-      "punctuation.definition.template-expression",
-      "keyword.other.unit.px.css",
-      "keyword.other.unit"
+        "invalid",
+        "keyword.operator",
+        "constant.numeric.css",
+        "constant.numeric.decimal",
+        "constant.numeric.json",
+        "punctuation.definition.template-expression",
+        "keyword.other.unit.px.css",
+        "keyword.other.unit"
       ],
       "settings": {
-      "fontStyle": "italic bold",
-      "foreground": "#FFD60A"
+        "foreground": "#FFD60A",
+        "fontStyle": "italic bold"
       }
     },
     {
       "scope": [
-        "support.constant.property-value.css",
+        "support.constant.property-value.css"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#F47CC4"
+        "foreground": "#F47CC4",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -419,8 +449,8 @@
         "punctuation.definition.tag"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#FFD60A"
+        "foreground": "#FFD60A",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -429,8 +459,8 @@
         "entity.other.keyframe-offset.percentage.css"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#FFD60A"
+        "foreground": "#FFD60A",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -440,8 +470,8 @@
         "punctuation.accessor"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#FFF6C2"
+        "foreground": "#FFF6C2",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -487,8 +517,8 @@
         "comment.block.documentation source"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#4D6071"
+        "foreground": "#4D6071",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -497,7 +527,7 @@
         "support.constant.core.php"
       ],
       "settings": {
-        "foreground": "#f47CC4"
+        "foreground": "#F47CC4"
       }
     },
     {
@@ -647,7 +677,7 @@
         "keyword.codetag.notation"
       ],
       "settings": {
-        "foreground": "#FFD60A" 
+        "foreground": "#FFD60A"
       }
     },
     {
@@ -656,8 +686,8 @@
         "variable.object.property"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#FFC300"
+        "foreground": "#FFC300",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -684,7 +714,7 @@
         "keyword.operator.math"
       ],
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#89DDFF"
       }
     },
     {
@@ -799,8 +829,8 @@
         "keyword.storage.modifier"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#C8A7F1"
+        "foreground": "#C8A7F1",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -847,7 +877,7 @@
         "punctuation.definition.string.end.python"
       ],
       "settings": {
-        "foreground": "#89ddff60"
+        "foreground": "#89DDFF60"
       }
     },
     {
@@ -957,7 +987,7 @@
         "source.diff punctuation.definition.deleted.diff"
       ],
       "settings": {
-        "foreground": "#f47CC4"
+        "foreground": "#F47CC4"
       }
     },
     {
@@ -965,7 +995,7 @@
         "source.diff meta.diff.header.command"
       ],
       "settings": {
-        "foreground": "#FFC300" 
+        "foreground": "#FFC300"
       }
     },
     {
@@ -974,7 +1004,7 @@
         "source.diff meta.diff.range.unified"
       ],
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#89DDFF"
       }
     },
     {
@@ -997,7 +1027,7 @@
         "meta.tag.end.svelte keyword.control.svelte"
       ],
       "settings": {
-        "foreground": "#FFD60A" 
+        "foreground": "#FFD60A"
       }
     },
     {
@@ -1015,7 +1045,7 @@
         "invalid.illegal.character-not-allowed-here.html"
       ],
       "settings": {
-        "foreground": "#FFD60Aaa"
+        "foreground": "#FFD60AAA"
       }
     },
     {
@@ -1038,7 +1068,7 @@
         "markup.raw.block.markdown"
       ],
       "settings": {
-        "foreground": "#00E0C2" 
+        "foreground": "#00E0C2"
       }
     },
     {
@@ -1054,7 +1084,7 @@
         "punctuation.definition.list.begin"
       ],
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#89DDFF"
       }
     },
     {
@@ -1089,8 +1119,8 @@
         "punctuation.definition.bold"
       ],
       "settings": {
-        "fontStyle": "bold",
-        "foreground": "#C8A7F1"
+        "foreground": "#C8A7F1",
+        "fontStyle": "bold"
       }
     },
     {
@@ -1108,8 +1138,8 @@
         "punctuation.definition.italic"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#FFD60A"
+        "foreground": "#FFD60A",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -1136,8 +1166,8 @@
         "meta.embedded.block.frontmatter string.unquoted.plain.out"
       ],
       "settings": {
-        "fontStyle": "italic bold",
-        "foreground": "#3D4C5A"
+        "foreground": "#3D4C5A",
+        "fontStyle": "italic bold"
       }
     },
     {
@@ -1182,7 +1212,7 @@
         "source.css.scss meta.property-list.scss entity.name.tag.css"
       ],
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#89DDFF"
       }
     },
     {
@@ -1192,7 +1222,7 @@
         "entity.other.attribute-name.id punctuation.definition.entity"
       ],
       "settings": {
-        "foreground": "#f47CC4"
+        "foreground": "#F47CC4"
       }
     },
     {

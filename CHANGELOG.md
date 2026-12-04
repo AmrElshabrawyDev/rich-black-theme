@@ -3,6 +3,13 @@
 All notable changes to the "Amr Rich Theme" extension (`rich-black-theme.amr-rich-black-theme`) will be documented in this file.
 This format is based on [Keep a Changelog].
 
+## [Unreleased]
+
+### Changed 🔄
+
+- All six theme files share one layout: the same key order, colors grouped and ordered as in VS Code's theme color reference under a comment per group, hex colors in upper case, and the color-theme schema in every file (hover a color id in VS Code to see what it styles). No color changed
+- `pnpm themes` rewrites a theme in that layout; `pnpm check` and the tests fail when a file is out of layout or uses a color id VS Code does not document
+
 ## [1.5.0] - 2026-12-04 ✨
 
 ### Changed in 1.5.0 🔄

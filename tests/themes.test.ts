@@ -1,14 +1,19 @@
-// Checks every theme in package.json: it loads, and its text, comments and
-// line numbers are readable on the editor background (WCAG contrast).
+// Checks every theme in package.json: it loads, uses only colors VS Code knows,
+// is in the shared layout, and its text, comments and line numbers are
+// readable on the editor background (WCAG contrast).
 // Run: pnpm test
 
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { contrast, opaque } from "../scripts/contrast.ts";
+import { colorSections, formatTheme } from "../scripts/format-themes.ts";
 import { commentColors, readManifest, readThemes, root } from "../scripts/themes.ts";
 
 const themes = readThemes();
+const knownColors = new Set(colorSections().flatMap(({ ids }) => ids));
+// Colors of extensions the themes style; VS Code ignores them when the extension is missing
+const extensionColors = ["errorLens."];
 
 describe("contrast helpers", () => {
   test("contrast() matches known values", () => {
@@ -43,7 +48,7 @@ describe("package.json", () => {
   });
 });
 
-describe.each(themes)("$label", ({ label, theme }) => {
+describe.each(themes)("$label", ({ label, path, theme }) => {
   const background = theme.colors["editor.background"];
   const ratio = (color: string) => contrast(opaque(color, background ?? ""), background ?? "");
 
@@ -51,6 +56,17 @@ describe.each(themes)("$label", ({ label, theme }) => {
     expect(theme.type).toBe("dark");
     expect(theme.name).toBe(label);
     expect(background, "editor.background").toBeTruthy();
+  });
+
+  test("uses only color ids VS Code documents (or a listed extension's)", () => {
+    const unknown = Object.keys(theme.colors).filter(
+      (id) => !knownColors.has(id) && !extensionColors.some((prefix) => id.startsWith(prefix)),
+    );
+    expect(unknown).toEqual([]);
+  });
+
+  test("is in the shared layout (pnpm themes)", () => {
+    expect(readFileSync(join(root, path), "utf8") === formatTheme(theme, label)).toBe(true);
   });
 
   test("code text is readable (4.5:1)", () => {

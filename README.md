@@ -151,9 +151,12 @@ pnpm install
 pnpm check
 ```
 
-`pnpm check` runs ESLint, Prettier, the TypeScript check, the contrast-table
-check and the tests. Press `F5` in VS Code to open a window with the themes
-from this folder, and `pnpm package` builds the `.vsix`.
+`pnpm check` runs ESLint, Prettier, the TypeScript check, the theme-layout and
+contrast-table checks, and the tests. After editing a theme, `pnpm themes` puts
+it back in the shared layout: colors grouped and ordered as in VS Code's
+[theme color reference](https://code.visualstudio.com/api/references/theme-color),
+hex in upper case. Press `F5` in VS Code to open a window with the themes from
+this folder, and `pnpm package` builds the `.vsix`.
 
 Issues and ideas are welcome in [GitHub issues](https://github.com/AmrElshabrawyDev/rich-black-theme/issues).
 See the [changelog](CHANGELOG.md) for what changed in each version.

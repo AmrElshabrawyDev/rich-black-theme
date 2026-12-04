@@ -12,15 +12,16 @@ export const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 export interface TokenRule {
   name?: string;
   scope?: string | string[];
-  settings: { foreground?: string; fontStyle?: string };
+  settings: { foreground?: string; background?: string; fontStyle?: string };
 }
 
 export interface Theme {
   name?: string;
   type?: string;
+  semanticHighlighting?: boolean;
   colors: Record<string, string>;
   tokenColors?: TokenRule[];
-  semanticTokenColors?: Record<string, string | { foreground?: string }>;
+  semanticTokenColors?: Record<string, string | { foreground?: string; fontStyle?: string }>;
 }
 
 export interface ContributedTheme {
