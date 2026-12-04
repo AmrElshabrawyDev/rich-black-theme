@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { contrast, opaque } from "../scripts/contrast.ts";
 import { colorSections, formatTheme } from "../scripts/format-themes.ts";
-import { commentColors, readManifest, readThemes, root } from "../scripts/themes.ts";
+import { commentColors, readManifest, readThemes, root, scopesOf, type TokenRule } from "../scripts/themes.ts";
 
 const themes = readThemes();
 const knownColors = new Set(colorSections().flatMap(({ ids }) => ids));
@@ -45,6 +45,28 @@ describe("package.json", () => {
 
   test.each(manifest.contributes.themes)("$label: the theme file exists", ({ path }) => {
     expect(existsSync(join(root, path)), path).toBe(true);
+  });
+});
+
+describe("all themes", () => {
+  const ids = (colors: object) => Object.keys(colors);
+
+  test("every theme sets the same color ids", () => {
+    const first = ids(themes[0]?.theme.colors ?? {}).sort();
+    for (const { label, theme } of themes) expect(ids(theme.colors).sort(), label).toEqual(first);
+  });
+
+  test("every theme has the same token rules, in the same order", () => {
+    const scopes = (rules: TokenRule[] | undefined) => (rules ?? []).map((rule) => scopesOf(rule).join(", "));
+    const first = scopes(themes[0]?.theme.tokenColors);
+    expect(first.length).toBeGreaterThan(0);
+    for (const { label, theme } of themes) expect(scopes(theme.tokenColors), label).toEqual(first);
+  });
+
+  test("every theme styles the same semantic tokens", () => {
+    const first = ids(themes[0]?.theme.semanticTokenColors ?? {}).sort();
+    expect(first.length).toBeGreaterThan(0);
+    for (const { label, theme } of themes) expect(ids(theme.semanticTokenColors ?? {}).sort(), label).toEqual(first);
   });
 });
 

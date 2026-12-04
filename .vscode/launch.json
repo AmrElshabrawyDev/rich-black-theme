@@ -1,0 +1,14 @@
+{
+  // F5 opens a new VS Code window with the themes from this folder installed.
+  // Pick a theme there with Ctrl+K Ctrl+T; edits to a theme file show up after
+  // "Developer: Reload Window" in that window.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Try the themes",
+      "type": "extensionHost",
+      "request": "launch",
+      "args": ["--extensionDevelopmentPath=${workspaceFolder}"]
+    }
+  ]
+}

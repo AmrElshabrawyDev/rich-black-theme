@@ -108,6 +108,7 @@
     "activityBarBadge.foreground": "#0E121E",
     "activityBar.activeBorder": "#3A7FFF",
     "activityBar.activeBackground": "#3A7FFF26",
+    "activityBar.activeFocusBorder": "#3A7FFF",
     "activityBarTop.foreground": "#3A7FFF",
     "activityBarTop.activeBorder": "#3A7FFF",
     "activityBarTop.inactiveForeground": "#505B7C",
@@ -146,6 +147,7 @@
     "editorGroupHeader.tabsBackground": "#0E121E",
     "editorGroupHeader.tabsBorder": "#080A11",
     "editorGroupHeader.border": "#00000000",
+    "editorGroup.emptyBackground": "#121726",
     "tab.activeBackground": "#121726",
     "tab.activeForeground": "#3A7FFF",
     "tab.border": "#080A11",
@@ -176,6 +178,7 @@
     "editor.wordHighlightBackground": "#3A7FFF3D",
     "editor.wordHighlightBorder": "#3A7FFF8A",
     "editor.wordHighlightStrongBackground": "#3A7FFF4D",
+    "editor.wordHighlightStrongBorder": "#3A7FFF8A",
     "editor.findMatchBackground": "#3A7FFF30",
     "editor.findMatchHighlightBackground": "#3A7FFF3D",
     "editor.findRangeHighlightBackground": "#3A7FFF1D",
@@ -186,6 +189,7 @@
     "editor.lineHighlightBorder": "#3A7FFF26",
     "editorLink.activeForeground": "#BEC6DF",
     "editor.rangeHighlightBackground": "#3A7FFF1D",
+    "editor.rangeHighlightBorder": "#3A7FFF5C",
     "editorWhitespace.foreground": "#505B7C60",
     "editorIndentGuide.background1": "#505B7C33",
     "editorIndentGuide.activeBackground1": "#505B7CCC",
@@ -362,6 +366,8 @@
     "commandCenter.background": "#121726",
     "commandCenter.activeBackground": "#1A213760",
     "commandCenter.border": "#080A11",
+    "commandCenter.inactiveBorder": "#080A11",
+    "commandCenter.activeBorder": "#33416B",
 
     // Notification colors
     "notificationCenter.border": "#080A11",
@@ -427,6 +433,11 @@
 
     // Debug colors
     "debugToolBar.background": "#182038",
+    "debugTokenExpression.name": "#3398DB",
+    "debugTokenExpression.value": "#37AE6F",
+    "debugTokenExpression.string": "#37AE6F",
+    "debugTokenExpression.boolean": "#CC71BC",
+    "debugTokenExpression.number": "#D26D32",
 
     // Welcome page colors
     "welcomePage.progress.background": "#1A2137",
@@ -437,18 +448,24 @@
     "walkThrough.embeddedEditorBackground": "#121726",
 
     // Git colors
+    "gitDecoration.addedResourceForeground": "#37AE6F",
     "gitDecoration.modifiedResourceForeground": "#3398DB",
     "gitDecoration.deletedResourceForeground": "#C13838",
+    "gitDecoration.stageModifiedResourceForeground": "#3398DB",
     "gitDecoration.untrackedResourceForeground": "#37AE6F",
     "gitDecoration.ignoredResourceForeground": "#505B7C",
     "gitDecoration.conflictingResourceForeground": "#3A7FFF",
+    "gitDecoration.submoduleResourceForeground": "#CC71BC",
 
     // Settings Editor colors
     "settings.headerForeground": "#3A7FFF",
     "settings.modifiedItemIndicator": "#3A7FFF",
 
     // Breadcrumbs colors
+    "breadcrumb.foreground": "#BEC6DF",
     "breadcrumb.background": "#121726",
+    "breadcrumb.focusForeground": "#FFFFFF",
+    "breadcrumb.activeSelectionForeground": "#BEC6DF",
     "breadcrumbPicker.background": "#1A2137",
 
     // Debug Icons colors
@@ -486,17 +503,32 @@
     "errorLens.warningForeground": "#C9A02299"
   },
   "semanticTokenColors": {
+    "class": {
+      "foreground": "#DE456B"
+    },
     "class.declaration": {
       "foreground": "#935CD1"
     },
     "class.decorator": {
       "foreground": "#CC71BC"
     },
+    "enum": {
+      "foreground": "#935CD1"
+    },
     "enumMember": {
+      "foreground": "#935CD1"
+    },
+    "function": {
+      "foreground": "#3398DB"
+    },
+    "interface": {
       "foreground": "#935CD1"
     },
     "meta.decorator": {
       "foreground": "#CC71BC"
+    },
+    "method": {
+      "foreground": "#3398DB"
     },
     "namespace": {
       "foreground": "#3398DB"
@@ -510,6 +542,12 @@
     "property.declaration": {
       "foreground": "#BEC6DF"
     },
+    "struct": {
+      "foreground": "#935CD1"
+    },
+    "typeParameter": {
+      "foreground": "#935CD1"
+    },
     "variable": {
       "foreground": "#DE456B"
     },
@@ -518,27 +556,6 @@
     }
   },
   "tokenColors": [
-    {
-      "scope": [
-        "entity.name.class",
-        "variable.other.enummember"
-      ],
-      "settings": {
-        "foreground": "#935CD1"
-      }
-    },
-    {
-      "scope": "variable.other.readwrite",
-      "settings": {
-        "foreground": "#DE456B"
-      }
-    },
-    {
-      "scope": "support.variable",
-      "settings": {
-        "foreground": "#24B5A8"
-      }
-    },
     {
       "scope": [
         "comment",
@@ -566,6 +583,31 @@
       ],
       "settings": {
         "fontStyle": "italic bold"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.class",
+        "variable.other.enummember"
+      ],
+      "settings": {
+        "foreground": "#935CD1"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.readwrite"
+      ],
+      "settings": {
+        "foreground": "#DE456B"
+      }
+    },
+    {
+      "scope": [
+        "support.variable"
+      ],
+      "settings": {
+        "foreground": "#24B5A8"
       }
     },
     {

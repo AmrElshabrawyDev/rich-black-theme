@@ -5,8 +5,18 @@ This format is based on [Keep a Changelog].
 
 ## [Unreleased]
 
+### Added 🎉
+
+- Every theme now colors the same 418 parts of VS Code, each from its own palette: bracket pair colors, the diff editor, the overview ruler, breadcrumbs, the command center, the status bar items, debug icons, charts, inlay hints, the minimap, merge conflicts and more. Colors a theme already set did not change
+- The same semantic tokens in every theme (classes, interfaces, enums, functions, methods...), in the colors each theme already gives that code, so semantic highlighting matches the syntax colors
+- Error Lens colors in every theme (used only when the Error Lens extension is installed)
+- `F5` in this repository opens a VS Code window with the themes from the folder (`.vscode/launch.json`)
+- Tests that keep the themes in step: the same color ids, the same token rules in the same order, and the same semantic tokens in all six
+
 ### Changed 🔄
 
+- Rich Night Owl is rebuilt on the token rules the other five themes share, in its own colors (each rule takes the color most of its code had before), with semantic highlighting on like the others. Some code changes color where the shared rules group scopes Night Owl colored apart
+- The five Rich themes list their token rules in one order. In Rich Blue and Rich Golden, HTML and JSX tag names now take the theme's accent color, as in the other Rich themes; nothing else changed in those five
 - All six theme files share one layout: the same key order, colors grouped and ordered as in VS Code's theme color reference under a comment per group, hex colors in upper case, and the color-theme schema in every file (hover a color id in VS Code to see what it styles). No color changed
 - `pnpm themes` rewrites a theme in that layout; `pnpm check` and the tests fail when a file is out of layout or uses a color id VS Code does not document
 
